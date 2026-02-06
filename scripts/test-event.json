@@ -1,0 +1,23 @@
+{
+  "events": [
+    {
+      "eventId": "evt_sanity_test_001",
+      "timestamp": 1707148800000,
+      "message": "TypeError: Cannot read properties of undefined (reading 'id')",
+      "stack": "TypeError: Cannot read properties of undefined (reading 'id')\n    at getUser (/app/src/services/user.js:23:15)\n    at Object.<anonymous> (/app/src/app.js:45:3)",
+      "type": "TypeError",
+      "environment": "production",
+      "release": "v1.0.0",
+      "context": {
+        "user": {
+          "id": "user_123",
+          "email": "user@example.com"
+        },
+        "tags": {
+          "priority": "high",
+          "component": "auth"
+        }
+      }
+    }
+  ]
+}
